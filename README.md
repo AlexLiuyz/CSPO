@@ -1,6 +1,13 @@
 # CSPO: Hidden-State Cloud Geometry for Semi-Supervised Preference Optimization in LLM Reasoning
 
-Code and data for **CSPO** (AAAI 2027) on **GSM8K with Meta-Llama-3-8B**.
+Code, data and released outputs for *CSPO: Hidden-State Cloud Geometry for
+Semi-Supervised Preference Optimization in LLM Reasoning* (AAAI 2027), for the
+GSM8K / Meta-Llama-3-8B setting.
+
+[arXiv](https://arxiv.org/abs/2608.01014) · [Data](#data) · [Running](#running) · [Released outputs](#released-outputs) · [Citation](#citation)
+
+Yuzhou Liu (University of Southern California; [email](mailto:yuzhoul@usc.edu))
+and Xiyang Hu (Arizona State University; [email](mailto:xiyanghu@asu.edu)).
 
 ## Overview
 
@@ -81,6 +88,20 @@ results/    released outputs
 scripts/    launch.sh, run_cspo.sh and helpers
 src/        pipeline code
 tests/      CPU-only tests
+```
+
+## Citation
+
+```bibtex
+@misc{liu2026cspo,
+  title         = {{CSPO}: Hidden-State Cloud Geometry for Semi-Supervised Preference Optimization in {LLM} Reasoning},
+  author        = {Liu, Yuzhou and Hu, Xiyang},
+  year          = {2026},
+  eprint        = {2608.01014},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2608.01014}
+}
 ```
 
 ## License
