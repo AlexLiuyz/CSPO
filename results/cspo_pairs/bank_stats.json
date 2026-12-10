@@ -1,0 +1,122 @@
+[
+  {
+    "bank": 0,
+    "correct_points": 499,
+    "wrong_points": 499,
+    "support_prompts": 200
+  },
+  {
+    "bank": 1,
+    "correct_points": 468,
+    "wrong_points": 468,
+    "support_prompts": 200
+  },
+  {
+    "bank": 2,
+    "correct_points": 484,
+    "wrong_points": 484,
+    "support_prompts": 200
+  },
+  {
+    "bank": 3,
+    "correct_points": 496,
+    "wrong_points": 496,
+    "support_prompts": 200
+  },
+  {
+    "bank": 4,
+    "correct_points": 476,
+    "wrong_points": 476,
+    "support_prompts": 200
+  },
+  {
+    "bank": 5,
+    "correct_points": 475,
+    "wrong_points": 475,
+    "support_prompts": 200
+  },
+  {
+    "bank": 6,
+    "correct_points": 493,
+    "wrong_points": 493,
+    "support_prompts": 200
+  },
+  {
+    "bank": 7,
+    "correct_points": 471,
+    "wrong_points": 471,
+    "support_prompts": 200
+  },
+  {
+    "bank": 8,
+    "correct_points": 504,
+    "wrong_points": 504,
+    "support_prompts": 200
+  },
+  {
+    "bank": 9,
+    "correct_points": 475,
+    "wrong_points": 475,
+    "support_prompts": 200
+  },
+  {
+    "bank": 10,
+    "correct_points": 466,
+    "wrong_points": 466,
+    "support_prompts": 200
+  },
+  {
+    "bank": 11,
+    "correct_points": 486,
+    "wrong_points": 486,
+    "support_prompts": 200
+  },
+  {
+    "bank": 12,
+    "correct_points": 503,
+    "wrong_points": 503,
+    "support_prompts": 200
+  },
+  {
+    "bank": 13,
+    "correct_points": 496,
+    "wrong_points": 496,
+    "support_prompts": 200
+  },
+  {
+    "bank": 14,
+    "correct_points": 512,
+    "wrong_points": 512,
+    "support_prompts": 200
+  },
+  {
+    "bank": 15,
+    "correct_points": 491,
+    "wrong_points": 491,
+    "support_prompts": 200
+  },
+  {
+    "bank": 16,
+    "correct_points": 456,
+    "wrong_points": 456,
+    "support_prompts": 200
+  },
+  {
+    "bank": 17,
+    "correct_points": 477,
+    "wrong_points": 477,
+    "support_prompts": 200
+  },
+  {
+    "bank": 18,
+    "correct_points": 461,
+    "wrong_points": 461,
+    "support_prompts": 200
+  },
+  {
+    "bank": 19,
+    "correct_points": 442,
+    "wrong_points": 442,
+    "support_prompts": 200
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "dataset": "gsm8k",
+  "method": "hybrid_scpo_majority_cloud_best",
+  "selection_uses_gold_labels": false,
+  "support_rollouts": 4800,
+  "unlabeled_rollouts": 48800,
+  "unlabeled_prompts": 6100,
+  "eligible_pair_candidates": 4428,
+  "selected_pairs_before_filter": 1329,
+  "selected_pairs": 1329,
+  "selection_rule": "top keep_pair_frac=0.3",
+  "keep_pair_frac": 0.3,
+  "target_pair_count": 0,
+  "min_valid_rollouts": 2,
+  "require_unique_majority": true,
+  "min_majority_count": 0,
+  "vote_threshold_frac": 0.0,
+  "effective_banks": 20,
+  "pair_filter": {
+    "dataset": "gsm8k",
+    "num_input": 1329,
+    "num_kept": 1329,
+    "keep_rate": 1.0,
+    "min_chars": 20,
+    "max_chars": 6000,
+    "min_score_gap": null,
+    "allow_same_answer": false,
+    "filter_noise": true,
+    "skipped": {}
+  },
+  "rollout_prefilter": {
+    "enabled": true,
+    "require_explicit_pred_answer": true,
+    "skipped_rollouts": {
+      "rollout_empty_pred_answer": 4918,
+      "rollout_empty_text": 931,
+      "rollout_too_short": 219,
+      "rollout_web_noise": 189
+    },
+    "prompt_skipped": {
+      "only_one_answer_cluster": 90,
+      "tied_majority": 1568,
+      "too_few_valid_rollouts": 14
+    },
+    "valid_rollout_histogram": {
+      "0": 9,
+      "1": 5,
+      "2": 6,
+      "3": 18,
+      "4": 111,
+      "5": 391,
+      "6": 1084,
+      "7": 2239,
+      "8": 2237
+    },
+    "answer_cluster_histogram": {
+      "0": 9,
+      "1": 95,
+      "2": 437,
+      "3": 1016,
+      "4": 1343,
+      "5": 1365,
+      "6": 1111,
+      "7": 575,
+      "8": 149
+    }
+  },
+  "posthoc_chosen_correct_rate": 0.9036869826937547,
+  "posthoc_rejected_wrong_rate": 0.9811888638073739,
+  "posthoc_pure_pair_rate": 0.9036869826937547,
+  "posthoc_bad_reverse_rate": 0.018811136192626036
+}

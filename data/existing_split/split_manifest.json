@@ -1,0 +1,31 @@
+{
+  "dataset": "gsm8k",
+  "dataset_source": "openai/gsm8k",
+  "dataset_config": "main",
+  "seed": 42,
+  "support_num": 600,
+  "dev_num": 773,
+  "unlabeled_num": 6100,
+  "test_num": 1319,
+  "num_rollouts": 8,
+  "expected_support_rollouts": 4800,
+  "expected_unlabeled_rollouts": 48800,
+  "files": {
+    "support_prompts.jsonl": {
+      "sha256": "355bab1ee8cdfc3b1225a4be132201a33a45cba1f48d77f0b9a08d863d08c337",
+      "rows": 600
+    },
+    "dev.jsonl": {
+      "sha256": "7644ee174e260ec0b9541a8861b65c1d7087a4a9a68d76dc22c9754ed7cf8007",
+      "rows": 773
+    },
+    "unlabeled_prompts.jsonl": {
+      "sha256": "638afe0150b7f2bac71ad4080f409a2c4256361e47f8c5c31b5f8990e5699299",
+      "rows": 6100
+    },
+    "test.jsonl": {
+      "sha256": "b49d3a74df268e92cf8430e2417823cfae551f176af772518dd7f103c46798b0",
+      "rows": 1319
+    }
+  }
+}

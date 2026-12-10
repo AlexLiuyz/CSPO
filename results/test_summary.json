@@ -1,0 +1,8 @@
+{
+  "num_eval": 1319,
+  "num_correct": 689,
+  "accuracy": 0.5223654283548143,
+  "checkpoint": "best dev-accuracy epoch",
+  "checkpoint_epoch": 3,
+  "decoding": "greedy"
+}

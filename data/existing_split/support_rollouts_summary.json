@@ -1,0 +1,11 @@
+{
+  "dataset": "gsm8k",
+  "model_name": "meta-llama/Meta-Llama-3-8B",
+  "which": "support",
+  "prompts": 600,
+  "num_rollouts": 8,
+  "rows": 4800,
+  "correct": 1423,
+  "rollout_accuracy": 0.2964583333333333,
+  "complete_shards": 19
+}
